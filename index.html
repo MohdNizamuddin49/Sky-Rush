@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sky Rush — Arcade Flyer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">✦</span> SKY RUSH</div>
+      <div class="tagline">ONE MORE FLIGHT</div>
+    </header>
+
+    <section class="game-frame" aria-label="Sky Rush game">
+      <div class="sky-decor cloud cloud-one"></div>
+      <div class="sky-decor cloud cloud-two"></div>
+      <div class="sky-decor cloud cloud-three"></div>
+      <div class="sun"></div>
+      <div class="mountains"></div>
+      <div class="ground"></div>
+
+      <div class="hud">
+        <div class="score-label">SCORE</div>
+        <div id="score" class="score">0</div>
+        <div id="best" class="best-score">BEST 0</div>
+      </div>
+
+      <div id="bird" class="bird" aria-label="Player">
+        <div class="bird-wing"></div>
+        <div class="bird-eye"></div>
+        <div class="bird-beak"></div>
+      </div>
+
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <div class="mini-label">ARCADE GAME</div>
+          <h1 id="overlay-title">SKY RUSH</h1>
+          <p id="overlay-text">Tap, flap, and fly through the gaps.<br />How far can you go?</p>
+          <div class="how-to"><span>SPACE</span> or <span>CLICK</span> to flap</div>
+          <button id="play-button">START GAME <b>→</b></button>
+        </div>
+      </div>
+
+      <div id="flash" class="flash"></div>
+    </section>
+
+    <footer class="footer">
+      <span>✦ A tiny arcade challenge</span>
+      <span>SPACE / CLICK / TAP</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
